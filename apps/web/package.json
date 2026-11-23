@@ -1,0 +1,33 @@
+{
+  "name": "@dana-recovery/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "python3 e2e/e2e.py",
+    "a11y": "python3 e2e/axe.py"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5",
+    "axe-core": "^4.10.0",
+    "jsdom": "^31.0.1",
+    "typescript": "^5.8.0",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.1"
+  }
+}

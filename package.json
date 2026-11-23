@@ -1,0 +1,16 @@
+{
+  "name": "dana-transfer-recovery",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototipe konsep Informasi Kendala dan Pemulihan Transfer (bukan produk resmi DANA)",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "build": "npm run build -w apps/web",
+    "preview": "npm run preview -w apps/web",
+    "typecheck": "npm run typecheck -w apps/web",
+    "test": "npm run test -w apps/web",
+    "check": "npm run typecheck && npm run test && npm run build"
+  },
+  "engines": { "node": ">=20" }
+}
